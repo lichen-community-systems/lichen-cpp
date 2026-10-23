@@ -7,6 +7,7 @@ static void runAllTests(void) {
     RUN_TEST_GROUP(CompatibilityTests);
     RUN_TEST_GROUP(QueueTests);
     RUN_TEST_GROUP(LatestValueSlotTests);
+    RUN_TEST_GROUP(CallbackTests);
 }
 
 int main(int argc, const char* argv[]) {
