@@ -17,8 +17,6 @@ set(UNITY_EXTENSION_FIXTURE ON CACHE BOOL "" FORCE)
 add_subdirectory(${UNITY_DIR} unity)
 target_compile_definitions(unity PUBLIC UNITY_INCLUDE_DOUBLE)
 
-# Each test-*.cpp registers a fixture group, test-main.cpp is the
-# shared runner.
 file(GLOB LICHEN_TEST_SOURCES CONFIGURE_DEPENDS "test-*.cpp")
 add_executable(lichen-cpp-tests ${LICHEN_TEST_SOURCES})
 
@@ -36,6 +34,7 @@ lichen_configure_test_target(lichen-cpp-tests)
 
 add_test(NAME ResultTests COMMAND lichen-cpp-tests -g ResultTests)
 add_test(NAME CompatibilityTests COMMAND lichen-cpp-tests -g CompatibilityTests)
+add_test(NAME MathTests COMMAND lichen-cpp-tests -g MathTests)
 add_test(NAME QueueTests COMMAND lichen-cpp-tests -g QueueTests)
 add_test(NAME LatestValueSlotTests COMMAND lichen-cpp-tests -g LatestValueSlotTests)
 add_test(NAME CallbackTests COMMAND lichen-cpp-tests -g CallbackTests)

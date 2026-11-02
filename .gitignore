@@ -2,3 +2,5 @@ build/
 .cache/
 .clangd
 .zed/
+.direnv/
+.envrc.local

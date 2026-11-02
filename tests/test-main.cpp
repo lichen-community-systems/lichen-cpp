@@ -5,6 +5,7 @@
 static void runAllTests(void) {
     RUN_TEST_GROUP(ResultTests);
     RUN_TEST_GROUP(CompatibilityTests);
+    RUN_TEST_GROUP(MathTests);
     RUN_TEST_GROUP(QueueTests);
     RUN_TEST_GROUP(LatestValueSlotTests);
     RUN_TEST_GROUP(CallbackTests);
