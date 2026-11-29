@@ -1,3 +1,5 @@
+# Copyright 2026 Lichen Community Systems Worker Cooperative Canada. Licensed under the MIT License.
+
 cmake_minimum_required(VERSION 3.21)
 
 project(lichen_cpp

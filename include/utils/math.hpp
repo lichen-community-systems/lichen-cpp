@@ -1,3 +1,5 @@
+// Copyright 2026 Lichen Community Systems Worker Cooperative Canada. Licensed under the MIT License.
+
 #pragma once
 
 #include <type_traits>
